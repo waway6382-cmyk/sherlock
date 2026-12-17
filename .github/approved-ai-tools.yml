@@ -1,0 +1,5 @@
+# Approved AI tools for Sherlock.
+# This is deny-by-default: approved_tools must be explicitly maintained.
+version: 1
+default: deny
+approved_tools: []
